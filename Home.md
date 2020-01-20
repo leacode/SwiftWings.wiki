@@ -116,6 +116,7 @@ dependencies: [
 <li><a href="https://github.com/leacode/SwiftWings/blob/master/Sources/Extensions/Foundation/String/String%2BValidation.swift"><code>String+Validation</code></a></li>
 
 </ul>
+</details>
 
 ## Author
 
