@@ -3,7 +3,7 @@ SwiftWings contains extensions for Swift for all the platforms that can run Swif
 ## List of Extensions
 
 <ul>
-<li><a href="https://github.com/leacode/SwiftWings/blob/master/Sources/Extensions/Foundation/Array/Array%2BSubscript.swift"><code>Array+Subscript</code></a></li>
+<li><a href="https://github.com/leacode/SwiftWings/wiki/Array-Subscript"><code>Array+Subscript</code></a></li>
 
 <li><a href="https://github.com/leacode/SwiftWings/blob/master/Sources/Extensions/Foundation/Data/Data%2BExtensions.swift"><code>Data+Extensions</code></a></li>
 
