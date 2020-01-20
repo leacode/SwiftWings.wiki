@@ -89,6 +89,7 @@ dependencies: [
 <details>
 <summary>Extensions</summary>
 </br>
+
 <ul>
 <li><a href="https://github.com/leacode/SwiftWings/wiki/Array-Subscript"><code>Array+Subscript</code></a></li>
 
