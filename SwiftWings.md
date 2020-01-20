@@ -1,4 +1,4 @@
-`SwiftWings` is A collection of Swift extensions. It support iOS, macOS, tvOS, watchOS. You can also integrate the framework in your server side project by using Swift Package Manager.
+`SwiftWings` is A collection of Swift extensions. It supports iOS, macOS, tvOS, watchOS. You can also integrate the framework in your server-side project by using Swift Package Manager.
 
 ## Requirements
 
