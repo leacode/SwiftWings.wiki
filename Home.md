@@ -1,6 +1,6 @@
 # SwiftWings Wiki
 
-SwiftWings is a grab bag of pragmatic `Foundation` extensions plus focused helpers for dates, time zones, and number/string handling. This wiki expands on the README by showing how to install the library, mirror docs, and jump straight to the API notes you need.
+SwiftWings is a grab bag of pragmatic `Foundation` Swift extensions. This wiki expands on the README by showing how to install the library, mirror docs, and jump straight to the API notes you need.
 
 ## How to Use the Library
 
