@@ -7,14 +7,14 @@ SwiftWings is a grab bag of pragmatic `Foundation` Swift extensions. This wiki e
 ### Swift Package Manager (recommended)
 
 1. In Xcode choose `File > Add Package Dependencies...`.
-2. Paste `https://github.com/leacode/SwiftWings` and pick the latest version (1.9.0+ for Linux + macOS 11 support).
+2. Paste `https://github.com/leacode/SwiftWings` and pick the latest version (1.9.1+ for Linux + macOS 11 support).
 3. Add `SwiftWings` to every target that needs the extensions.
 
 **Server-side**: add a dependency entry to `Package.swift`.
 
 ```swift
 dependencies: [
-  .package(url: "https://github.com/leacode/SwiftWings.git", from: "1.9.0")
+  .package(url: "https://github.com/leacode/SwiftWings.git", from: "1.9.1")
 ],
 targets: [
   .target(
