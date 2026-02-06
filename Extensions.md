@@ -86,6 +86,15 @@ SwiftWings ships a suite of lightweight `Foundation` extensions. This reference 
 - **Tests**: `Tests/Extensions/Range`
 - **Highlights**: Reserved for future range helpers. (No public APIs today.)
 
+
+## URL ([details](extensions/URL.md))
+- **Source**: `Sources/Extensions/Foundation/URL/URL+Query.swift`
+- **Tests**: `Tests/Extensions/URL/URL+QueryTests.swift`
+- **Highlights**:
+  - `queryParameters` surfaces URL query items as a dictionary, mirroring SwifterSwift's approach to coalesce duplicate keys.
+  - `mergingQueryParameters(_:replaceExisting:)` merges, replaces, or removes query keys in one pass, inspired by community discussions on URLComponents usage.
+  - `removingQueryParameters(_:)` removes specific query keys without mutating other items.
+
 ## Sequence ([details](extensions/Sequence.md))
 - **Source**: `Sources/Extensions/Foundation/Sequence/Sequence+Extensions.swift`
 - **Tests**: `Tests/Extensions/Sequence`
